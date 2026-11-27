@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "testedFlow": "Google → web → lokálna AI → SQLite",
+  "checked": 21,
+  "saved": 4,
+  "duplicates": 1,
+  "rejected": 15,
+  "errors": 1,
+  "reason": "Dosiahnutý časový limit 12 minút.",
+  "records": [
+    {
+      "company": "FHB Group",
+      "domain": "fhb.cz",
+      "source": "https://www.fhb.cz/",
+      "evidence": "Komplexní logistické služby pod jednou střechou",
+      "hypothesis": "Koderie môže spolupracovať s FHB Group pre poskytovanie logistických riešení v ��R."
+    },
+    {
+      "company": "Cushman & Wakefield",
+      "domain": "cushmanwakefield.com",
+      "source": "https://www.cushmanwakefield.com/cs-cz/czech-republic/industries/logistics-and-industrial",
+      "evidence": "Search Menu CONTACT US SHARE ON FACEBOOK SHARE ON TWITTER SHARE ON LINKEDIN I RECOMMEND VISITING CUSHMANWAKEFIELD.COM TO READ:%0A%0A {0} %0A%0A {1} Czech Republic Odvětví a sektory Logistika a průmysl ODVĚTVÍ A SEKTORY LOGISTIKA A PRŮMYSL Odolné strategie, globální dosah, chytřejší provoz CO NÁS ODLIŠUJE SLUŽBY TÝM",
+      "hypothesis": "Koderie môže spolupracovať s Cushman & Wakefield na vývoji logistických riešení pre český trh."
+    },
+    {
+      "company": "Přepravní společnost FOFR",
+      "domain": "fofrcz.cz",
+      "source": "https://www.fofrcz.cz/",
+      "evidence": "FOFR - česká přepravní společnost",
+      "hypothesis": "Koderie môže spolupracovať s FOFR pre vývoj a implementáciu logistických riešení pre české zákazníkov."
+    },
+    {
+      "company": "ViT Logistics",
+      "domain": "vit-log.cz",
+      "source": "https://vit-log.cz/kontakt/",
+      "evidence": "K Hrušovu 292/4, Praha 10",
+      "hypothesis": "Koderie môže spolupracovať s ViT Logistics v oblasti logistiky a spolupráce s českými zákazníkmi."
+    }
+  ]
+}
